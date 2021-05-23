@@ -1,5 +1,6 @@
 * Users Authorization: 
   * Users can signup, login, logout
+  * Users can update their display name
 * Adventures
   * Users can view all other users adventures without being logged in
   * Users can create their own adventures if they are logged in
