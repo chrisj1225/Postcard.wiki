@@ -16,14 +16,14 @@ Tim Fraczak (flex magician)
 * Set up google maps API - Tim & Freddy
 
 ## Tuesday (5/25)
-* Set up backend for Adventures - Daniel
+* Set up backend for Trips - Daniel
 * Flex & PM - Chris
-* Build Adventure Index / Landing Page - Freddy
+* Build Trip Index / Landing Page - Freddy
 * Implement google maps API - Tim
 
 ## Wednesday (5/26)
-* Set up backend for Logs & finish AWS - Daniel
-* Adventure Show Page, map route - Freddy, Chris
+* Set up backend for Postcards & finish AWS - Daniel
+* Trip Show Page, map route - Freddy, Chris
 * Write seed data - Tim
 
 ## Thursday (5/27)
@@ -31,5 +31,5 @@ Tim Fraczak (flex magician)
 * Refactor & clean up code (polish backend) - Daniel
 * Implement following filter on landing page - Tim/Chris
 * Polish frontend - Tim/Chris
-* Log Show Page - Freddy
+* Postcard Show Page - Freddy
 
