@@ -5,4 +5,4 @@ We will need to:
 * Build a database to store users trips and postcards
 * Implement a google maps API
 * Implement photo storage with AWS
-* Create a visually pleasing experience of a user's entire adventure.
+* Create a visually pleasing experience of a user's entire trip.
