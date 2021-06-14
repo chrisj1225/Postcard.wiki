@@ -1,1 +1,1 @@
-Welcome to the QuestLog wiki!
+Welcome to the Postcard wiki!
